@@ -1,5 +1,4 @@
-# 23CSE313 FOUNDATIONS OF CYBER SECURITY<img width="1467" height="193" alt="image" src="https://github.com/user-attachments/assets/edf6d063-5f9c-4b29-928c-c642b1ca3560" />
-
+# 23CSE313 FOUNDATIONS OF CYBER SECURITY
 
 Theory/ Practical on Foundations Of CyberSecurity
 ## COURSE PLAN
@@ -15,10 +14,10 @@ Theory/ Practical on Foundations Of CyberSecurity
   </tr>
   <tr>
     <td style="text-align: center; white-space: nowrap;">Session 1</td>
-    <td style="text-align: center;"></td>
-    <td style="text-align: center;"></td>
+    <td style="text-align: center;">Introduction to CyberSecurity</td>
+    <td style="text-align: center;"><a href="https://amritauniv-my.sharepoint.com/:p:/g/personal/vishnuss_am_amrita_edu/IQAh4cF-8brOSb79zXS2eT8eAcAc4yCEd18v5rn8Bcs1vz0?e=Ot1QFH"></td>
     <td style="text-align: center;">
-      <a href=>Watch Video</a>
+      <a href=></a>
     </td>
 
 </table>
