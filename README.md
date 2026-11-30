@@ -4,7 +4,7 @@ Theory/ Practical on Foundations Of CyberSecurity
 ## COURSE PLAN
 
 ## Topics and Study Materials
-### Reference Text Download Link: <a href="https://amritauniv-my.sharepoint.com/:b:/g/personal/vishnuss_am_amrita_edu/IQDGDp8tbVpgT4mO8EqTSTSXATlzSTfuvnX1tQts_g5VwlI?e=2No33M">Download</a><a href="https://amritauniv-my.sharepoint.com/:b:/g/personal/vishnuss_am_amrita_edu/IQByv3sANC7rTpLaOSySzPDPAcK2IPc0b0mI1xH4zWvh7fA?e=RY8VzW">Download</a>
+### Reference Text Download Link: <a href="https://amritauniv-my.sharepoint.com/:b:/g/personal/vishnuss_am_amrita_edu/IQDGDp8tbVpgT4mO8EqTSTSXATlzSTfuvnX1tQts_g5VwlI?e=2No33M">Text 1 Download</a><br><a href="https://amritauniv-my.sharepoint.com/:b:/g/personal/vishnuss_am_amrita_edu/IQByv3sANC7rTpLaOSySzPDPAcK2IPc0b0mI1xH4zWvh7fA?e=RY8VzW">Text 2 Download</a>
 <table border="1" width="100%">
   <tr>
     <th style="width: 30%; text-align: center; white-space: nowrap;">Session</th>
