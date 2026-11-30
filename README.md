@@ -1,4 +1,5 @@
-# Foundations-Of-CyberSecurity
+# 23CSE313 FOUNDATIONS OF CYBER SECURITY<img width="1467" height="193" alt="image" src="https://github.com/user-attachments/assets/edf6d063-5f9c-4b29-928c-c642b1ca3560" />
+
 
 Theory/ Practical on Foundations Of CyberSecurity
 ## COURSE PLAN
