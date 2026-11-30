@@ -15,7 +15,7 @@ Theory/ Practical on Foundations Of CyberSecurity
   <tr>
     <td style="text-align: center; white-space: nowrap;">Session 1</td>
     <td style="text-align: center;">Introduction to CyberSecurity</td>
-    <td style="text-align: center;"><a href="https://amritauniv-my.sharepoint.com/:p:/g/personal/vishnuss_am_amrita_edu/IQAh4cF-8brOSb79zXS2eT8eAcAc4yCEd18v5rn8Bcs1vz0?e=Ot1QFH"></a></td>
+    <td style="text-align: center;"><a href="https://amritauniv-my.sharepoint.com/:p:/g/personal/vishnuss_am_amrita_edu/IQAh4cF-8brOSb79zXS2eT8eAcAc4yCEd18v5rn8Bcs1vz0?e=Ot1QFH">Download PPT</a></td>
     <td style="text-align: center;">
       <a href=></a>
     </td>
